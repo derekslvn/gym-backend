@@ -115,3 +115,6 @@ gym_backend/
   core/
   manage.py
 ```
+
+
+khaled : iam here 
